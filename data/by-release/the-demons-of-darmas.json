@@ -77,7 +77,7 @@
     "magicCost": {
       "sympathy:class": 1
     },
-    "text": "Group Tactics 1: After you declare 3 or more attackers, you may add 1 to this unit's attack value for the remainder of this turn.\n\n* Transform 1: While you do not have the first player token, the attack value, life value, and recover value of this unit are increased by 1",
+    "text": "Group Tactics 1: After you declare 3 or more attackers, you may add 1 to this unit's attack value for the remainder of this turn.\n\n* Transform 1: While you do not have the first player token, the attack value, life value, and recover value of this unit are increased by 1.",
     "attack": 1,
     "life": 1,
     "recover": 0,
